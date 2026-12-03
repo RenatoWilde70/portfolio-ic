@@ -1,0 +1,1077 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:wght@400;500;600;700&display=swap');
+
+
+/* ============================= */
+/* PALETA DE CORES               */
+/* ============================= */
+
+.pagina-projetos {
+
+    --bg: #0B0B0D;
+    --surface: #171519;
+    --line: #302B32;
+    --red: #701F2B;
+    --gold: #A38B62;
+    --fg: #D8CBB3;
+    --muted: #8C8580;
+
+    --font-title: 'Cinzel', serif;
+    --font-text: 'Cormorant Garamond', serif;
+
+    margin: 0;
+    min-height: 100vh;
+
+    background-color: var(--bg);
+    color: var(--fg);
+
+    font-family: var(--font-text);
+
+    overflow-x: hidden;
+    isolation: isolate;
+}
+
+.pagina-projetos * {
+    box-sizing: border-box;
+}
+
+
+/* ============================= */
+/* FUNDO                         */
+/* ============================= */
+
+.fundo-projetos {
+
+    position: fixed;
+    inset: 0;
+
+    background:
+        linear-gradient(
+            rgba(11, 11, 13, 0.35),
+            rgba(11, 11, 13, 0.95)
+        ),
+        url("assets/images/Castelo portfolio.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    z-index: -1;
+}
+
+
+/* ============================= */
+/* BOTÃO DE RETORNO              */
+/* ============================= */
+
+.voltar {
+
+    position: absolute;
+
+    top: 30px;
+    left: 35px;
+
+    font-family: var(--font-title);
+    font-size: 13px;
+
+    letter-spacing: 4px;
+
+    color: var(--fg);
+    text-decoration: none;
+
+    transition: color 0.4s;
+}
+
+.voltar:hover {
+    color: var(--red);
+}
+
+
+/* ============================= */
+/* TÍTULO PRINCIPAL              */
+/* ============================= */
+
+.cabecalho-projetos {
+
+    text-align: center;
+
+    padding: 85px 20px 20px;
+}
+
+.cabecalho-projetos h1 {
+
+    font-family: var(--font-title);
+
+    font-size: clamp(30px, 5vw, 60px);
+    font-weight: 400;
+
+    letter-spacing: 4px;
+
+    color: var(--fg);
+
+    text-shadow:
+        3px 3px 0 var(--bg),
+        0 0 25px rgba(0, 0, 0, 0.9);
+}
+
+.linha-decorativa {
+
+    width: 300px;
+    max-width: 90%;
+    height: 2px;
+
+    margin: 25px auto;
+
+    background: linear-gradient(
+        to right,
+        transparent,
+        var(--red),
+        transparent
+    );
+}
+
+
+/* ============================= */
+/* ORGANIZAÇÃO DOS LIVROS        */
+/* ============================= */
+
+.biblioteca {
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 100px;
+
+    padding: 60px 30px 100px;
+}
+
+.livro {
+
+    position: relative;
+
+    width: 320px;
+    height: 440px;
+
+    perspective: 1800px;
+
+    transition: transform 0.5s;
+}
+
+.livro:not(.aberto):hover {
+
+    transform: translateY(-8px);
+}
+
+
+/* ============================= */
+/* CAPAS DOS LIVROS              */
+/* ============================= */
+
+.capa {
+
+    position: absolute;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    padding: 15px;
+
+    background:
+
+        repeating-linear-gradient(
+            125deg,
+            transparent 0px,
+            transparent 3px,
+            rgba(216, 203, 179, 0.025) 4px
+        ),
+
+        radial-gradient(
+            ellipse at center,
+            #24171C,
+            #171519 50%,
+            #0B0B0D 100%
+        );
+
+    border: 2px solid var(--line);
+    border-left: 10px solid #080809;
+
+    border-radius: 2px;
+
+    color: var(--fg);
+
+    box-shadow:
+        10px 15px 35px #000,
+        inset 0 0 45px #000;
+
+    cursor: pointer;
+
+    font-family: var(--font-title);
+
+    transform-origin: left center;
+    transform-style: preserve-3d;
+
+    backface-visibility: hidden;
+
+    transition:
+        transform 1.2s ease-in-out,
+        box-shadow 0.5s,
+        border-color 0.5s;
+
+    z-index: 2;
+}
+
+.capa:hover {
+
+    border-color: var(--red);
+
+    box-shadow:
+        10px 15px 35px #000,
+        0 0 25px rgba(112, 31, 43, 0.25),
+        inset 0 0 45px #000;
+}
+
+
+/* ============================= */
+/* MOLDURAS                      */
+/* ============================= */
+
+.moldura-capa {
+
+    position: relative;
+
+    width: 100%;
+    height: 100%;
+
+    border: 1px solid var(--line);
+
+    outline: 1px solid var(--red);
+    outline-offset: -7px;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: space-around;
+    align-items: center;
+
+    padding: 20px 12px;
+}
+
+.moldura-capa::before,
+.moldura-capa::after {
+
+    content: "";
+
+    position: absolute;
+
+    width: 30px;
+    height: 30px;
+
+    border-color: var(--red);
+    border-style: solid;
+}
+
+.moldura-capa::before {
+
+    top: 8px;
+    left: 8px;
+
+    border-width: 2px 0 0 2px;
+}
+
+.moldura-capa::after {
+
+    bottom: 8px;
+    right: 8px;
+
+    border-width: 0 2px 2px 0;
+}
+
+
+/* ============================= */
+/* TÍTULOS DAS CAPAS             */
+/* ============================= */
+
+.titulo-capa {
+
+    font-family: var(--font-title);
+
+    font-size: 21px;
+    font-weight: 400;
+
+    letter-spacing: 2px;
+
+    color: var(--fg);
+
+    text-align: center;
+
+    margin: 10px 0;
+}
+
+
+/* ============================= */
+/* ARTES CONCEITUAIS             */
+/* ============================= */
+
+.arte-capa {
+
+    width: 190px;
+    height: 250px;
+
+    color: var(--fg);
+
+    opacity: 0.9;
+
+    overflow: visible;
+
+    filter: drop-shadow(
+        3px 3px 0px #000
+    );
+
+    transition:
+        color 0.5s,
+        filter 0.5s,
+        transform 0.5s;
+}
+
+.circulo-decorativo {
+
+    stroke: var(--red);
+}
+
+.capa:hover .arte-capa {
+
+    color: #E5E1D6;
+
+    transform: scale(1.03);
+}
+
+
+/* ============================= */
+/* ANIMAÇÃO DO POSTE             */
+/* ============================= */
+
+.livro-poste {
+
+    --intensidade-luz: 0;
+}
+
+
+/* HALO AO REDOR DA LÂMPADA */
+
+.halo-poste {
+
+    opacity: var(--intensidade-luz);
+
+    transition: opacity 0.2s ease;
+
+    pointer-events: none;
+}
+
+
+/* VIDRO DA LÂMPADA */
+
+.lampada {
+
+    fill: #F5D99B;
+
+    fill-opacity: var(--intensidade-luz);
+
+    filter: drop-shadow(
+        0 0 8px #D4AD65
+    );
+
+    transition: fill-opacity 0.2s ease;
+}
+
+
+/* BRILHO NA CAPA */
+
+.livro-poste .capa {
+
+    box-shadow:
+        10px 15px 35px #000,
+        0 0 35px rgba(
+            163,
+            139,
+            98,
+            var(--intensidade-luz)
+        ),
+        inset 0 0 45px #000;
+}
+
+
+/* ACENDER AO USAR O TECLADO */
+
+.livro-poste:focus-within {
+
+    --intensidade-luz: 1 !important;
+}
+
+
+/* ============================= */
+/* ANIMAÇÃO DA CHAVE             */
+/* ============================= */
+
+.chave-entrada {
+
+    opacity: 0;
+
+    transform:
+        translate(40px, -25px)
+        rotate(-25deg);
+
+    transform-origin: 165px 155px;
+
+    transition:
+        opacity 0.5s ease,
+        transform 0.8s ease;
+
+    pointer-events: none;
+}
+
+.chave {
+
+    filter: drop-shadow(
+        0 0 6px rgba(163, 139, 98, 0.6)
+    );
+
+    transform-origin: 165px 155px;
+}
+
+
+/* SURGIMENTO DA CHAVE */
+
+.livro-cofre:not(.aberto):hover .chave-entrada,
+.livro-cofre:not(.aberto):focus-within .chave-entrada {
+
+    opacity: 1;
+
+    transform:
+        translate(0, 0)
+        rotate(0deg);
+}
+
+
+/* FLUTUAÇÃO DA CHAVE */
+
+.livro-cofre:not(.aberto):hover .chave,
+.livro-cofre:not(.aberto):focus-within .chave {
+
+    animation: flutuarChave 1s ease-in-out infinite;
+}
+
+@keyframes flutuarChave {
+
+    0%, 100% {
+
+        transform:
+            translateY(0)
+            rotate(0deg);
+    }
+
+    50% {
+
+        transform:
+            translateY(-6px)
+            rotate(-5deg);
+    }
+}
+
+
+/* BRILHO DO CADEADO */
+
+.livro-cofre:hover .arte-cofre {
+
+    filter: drop-shadow(
+        0 0 8px rgba(163, 139, 98, 0.4)
+    );
+}
+
+
+/* ============================= */
+/* INTERIOR DOS LIVROS           */
+/* ============================= */
+
+.pagina-interna {
+
+    position: absolute;
+    inset: 0;
+
+    padding: 25px;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    background:
+
+        repeating-linear-gradient(
+            45deg,
+            transparent 0px,
+            transparent 4px,
+            rgba(216, 203, 179, 0.015) 5px
+        ),
+
+        radial-gradient(
+            ellipse at center,
+            #211D23,
+            var(--surface),
+            var(--bg)
+        );
+
+    border: 3px solid var(--line);
+
+    border-radius: 2px;
+
+    color: var(--fg);
+
+    box-shadow:
+        inset 12px 0 25px #000,
+        5px 10px 25px #000;
+
+    overflow: hidden;
+
+    cursor: pointer;
+}
+
+.pagina-interna h2 {
+
+    font-family: var(--font-title);
+
+    font-size: 20px;
+    font-weight: 400;
+
+    letter-spacing: 1px;
+
+    text-align: center;
+
+    color: var(--fg);
+
+    margin: 0 0 20px;
+}
+
+
+/* ============================= */
+/* IMAGENS DOS PROJETOS          */
+/* ============================= */
+
+.imagem-projeto {
+
+    display: block;
+
+    width: 100%;
+    height: 170px;
+
+    object-fit: contain;
+
+    border: 1px solid var(--red);
+
+    padding: 5px;
+
+    background-color: var(--bg);
+
+    box-shadow:
+        4px 4px 0 #080809;
+
+    filter: saturate(0.8);
+
+    transition: filter 0.5s;
+}
+
+.imagem-projeto:hover {
+
+    filter: saturate(1);
+}
+
+
+/* ============================= */
+/* DESCRIÇÕES                    */
+/* ============================= */
+
+.pagina-interna p {
+
+    font-family: var(--font-text);
+
+    font-size: 18px;
+    font-weight: 400;
+
+    line-height: 1.4;
+
+    text-align: center;
+
+    color: var(--fg);
+
+    margin-top: 20px;
+}
+
+
+/* ============================= */
+/* ABERTURA DOS LIVROS           */
+/* ============================= */
+
+.livro.aberto {
+
+    z-index: 5;
+}
+
+.livro.aberto .capa {
+
+    transform: rotateY(-155deg);
+
+    pointer-events: none;
+}
+
+.livro.aberto .pagina-interna {
+
+    box-shadow:
+        inset 12px 0 25px #000,
+        0 0 25px rgba(112, 31, 43, 0.3);
+}
+
+.livro.aberto .halo-poste,
+.livro.aberto .chave-entrada {
+
+    opacity: 0;
+}
+
+
+/* ============================= */
+/* ACESSIBILIDADE                */
+/* ============================= */
+
+.capa:focus-visible {
+
+    outline: 2px solid var(--fg);
+
+    outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .livro,
+    .capa,
+    .arte-capa,
+    .halo-poste,
+    .lampada,
+    .chave-entrada {
+
+        transition: none;
+    }
+
+    .livro-cofre:hover .chave,
+    .livro-cofre:focus-within .chave {
+
+        animation: none;
+    }
+}
+
+
+/* ============================= */
+/* RESPONSIVIDADE                */
+/* ============================= */
+
+@media (max-width: 900px) {
+
+    .biblioteca {
+
+        flex-direction: column;
+
+        gap: 70px;
+    }
+
+    .livro {
+
+        width: min(280px, 100%);
+        height: 410px;
+    }
+
+    .livro.aberto .capa {
+
+        transform: rotateY(-180deg);
+    }
+
+    .cabecalho-projetos h1 {
+
+        letter-spacing: 2px;
+    }
+
+    .arte-capa {
+
+        width: 150px;
+        height: 210px;
+    }
+
+    .pagina-interna p {
+
+        font-size: 16px;
+    }
+}
+
+/* ============================= */
+/* PÁGINAS INTERNAS ADICIONAIS   */
+/* ============================= */
+
+.pagina-interna {
+
+    justify-content: space-between;
+
+    padding: 20px;
+}
+
+.folha {
+
+    display: none;
+
+    flex: 1;
+
+    width: 100%;
+    min-height: 0;
+
+    overflow-y: auto;
+}
+
+.folha.ativa {
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    animation: virarPagina 0.6s ease;
+}
+
+
+/* ANIMAÇÃO DE TROCA DE PÁGINA */
+
+@keyframes virarPagina {
+
+    from {
+
+        opacity: 0;
+
+        transform:
+            perspective(800px)
+            rotateY(-25deg)
+            translateX(10px);
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform:
+            perspective(800px)
+            rotateY(0deg)
+            translateX(0);
+    }
+}
+
+
+/* NAVEGAÇÃO ENTRE PÁGINAS */
+
+.navegacao-paginas {
+
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+
+    width: 100%;
+
+    padding-top: 12px;
+
+    border-top: 1px solid var(--red);
+}
+
+.navegacao-paginas button {
+
+    background: transparent;
+
+    border: 1px solid var(--red);
+
+    color: var(--fg);
+
+    font-size: 20px;
+
+    padding: 5px 12px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.navegacao-paginas button:hover {
+
+    background-color: var(--red);
+
+    color: var(--fg);
+}
+
+.navegacao-paginas button:disabled {
+
+    opacity: 0.25;
+
+    cursor: default;
+}
+
+.numero-pagina {
+
+    font-family: var(--font-title);
+
+    font-size: 12px;
+
+    color: var(--muted);
+}
+
+
+/* COMPONENTES DO LUMIXVIA */
+
+.componentes {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 12px;
+
+    width: 100%;
+
+    margin: 15px 0;
+}
+
+.componentes span {
+
+    border: 1px solid var(--red);
+
+    padding: 10px;
+
+    color: var(--fg);
+
+    font-family: var(--font-title);
+
+    font-size: 13px;
+
+    text-align: center;
+}
+
+
+/* OPERAÇÕES DO CRUD */
+
+.operacoes-crud {
+
+    width: 100%;
+}
+
+.operacoes-crud p {
+
+    border-bottom: 1px solid var(--line);
+
+    padding: 8px;
+
+    margin: 5px 0;
+
+    text-align: left;
+}
+
+.operacoes-crud strong {
+
+    color: var(--gold);
+
+    font-size: 24px;
+
+    margin-right: 10px;
+}
+
+/* ============================= */
+/* DESTRANCAMENTO DO CADEADO     */
+/* ============================= */
+
+.haste-cadeado {
+
+    transform-origin: 135px 110px;
+
+    transition: transform 0.5s ease;
+}
+
+
+/* MANTER A CHAVE VISÍVEL */
+
+.livro-cofre.destrancando .chave-entrada {
+
+    opacity: 1;
+
+    transform: translate(0, 0);
+
+    transition: none;
+}
+
+
+/* GIRAR A CHAVE */
+
+.livro-cofre.destrancando .chave {
+
+    transform-origin: 109px 155px;
+
+    animation:
+        destrancarChave 1.6s ease-in-out forwards;
+}
+
+@keyframes destrancarChave {
+
+    0% {
+
+        transform:
+            translate(35px, 0)
+            rotate(0deg);
+    }
+
+    35% {
+
+        transform:
+            translate(-9px, 0)
+            rotate(0deg);
+    }
+
+    65% {
+
+        transform:
+            translate(-9px, 0)
+            rotate(90deg);
+    }
+
+    85% {
+
+        transform:
+            translate(-9px, 0)
+            rotate(90deg);
+    }
+
+    100% {
+
+        transform:
+            translate(10px, -15px)
+            rotate(90deg);
+
+        opacity: 0;
+    }
+}
+
+
+/* ABRIR A HASTE DO CADEADO */
+
+.livro-cofre.destrancando .haste-cadeado {
+
+    animation:
+        abrirCadeado 1.6s ease forwards;
+}
+
+@keyframes abrirCadeado {
+
+    0%, 60% {
+
+        transform:
+            translateY(0)
+            rotate(0deg);
+    }
+
+    80% {
+
+        transform:
+            translateY(-12px)
+            rotate(0deg);
+    }
+
+    100% {
+
+        transform:
+            translateY(-12px)
+            rotate(25deg);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .folha.ativa,
+    .livro-cofre.destrancando .chave,
+    .livro-cofre.destrancando .haste-cadeado {
+
+        animation: none;
+    }
+}
+/* TÍTULO DA SEÇÃO DE PROJETOS */
+
+.secao-projetos {
+
+    flex-basis: 100%;
+
+    text-align: left;
+
+    max-width: 740px;
+
+    margin-bottom: -65px;
+}
+
+.secao-projetos h2 {
+
+    font-family: var(--font-title);
+
+    font-size: 28px;
+
+    font-weight: 400;
+
+    letter-spacing: 3px;
+
+    color: var(--fg);
+
+    margin: 0 0 15px;
+
+    text-shadow: 3px 3px 0 var(--bg);
+}
+
+.linha-projetos {
+
+    width: 220px;
+
+    height: 1px;
+
+    background: linear-gradient(
+        to right,
+        var(--red),
+        transparent
+    );
+}
+  .nero-olho {
+    transform-box: fill-box;
+    transform-origin: center;
+}
+
+.livro-layers:hover .nero-olho {
+    animation: piscar 3s infinite;
+}
+
+
+    @keyframes piscar {
+
+    0%, 40%, 50%, 100% {
+        transform: scaleY(1);
+    }
+
+    45% {
+        transform: scaleY(0.05);
+    }
+
+}
+.nero-corpo {
+    transform-box: fill-box;
+    transform-origin: center;
+    transform: scale(0.60);
+}

@@ -1,0 +1,680 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Chapter II - The Depths</title>
+
+    <link rel="stylesheet" href="Style.css">
+    <link rel="stylesheet" href="projetos.css">
+
+</head>
+
+<body class="pagina-projetos">
+
+    <div class="fundo-projetos"></div>
+
+    <a href="index.html" class="voltar">
+        ← Voltar capítulo?
+    </a>
+
+    <header class="cabecalho-projetos">
+
+        <h1>Chapter II - The Depths</h1>
+
+        <div class="linha-decorativa"></div>
+
+    </header>
+
+    <main class="biblioteca">
+<div class="secao-projetos">
+
+    <h2>Meus projetos</h2>
+
+    <div class="linha-projetos"></div>
+
+</div>
+        <!-- PRIMEIRO PROJETO: LUMIXVIA -->
+
+        <article class="livro livro-poste">
+
+            <div class="pagina-interna">
+
+<div class="pagina-interna">
+
+    <!-- PRIMEIRA PÁGINA -->
+
+    <div class="folha ativa">
+
+        <h2>LumixVia</h2>
+
+        <img
+            src="assets/images/lumixvia.png"
+            alt="Protótipo do poste inteligente"
+            class="imagem-projeto"
+        >
+
+        <p>
+            Projeto de um poste inteligente
+            desenvolvido para a Praça do Derby,
+            integrando tecnologia, fiscalização adequada e segurança aos frequentadores. 
+        </p>
+
+    </div>
+
+
+    <!-- SEGUNDA PÁGINA -->
+
+    <div class="folha">
+
+        <h2>Componentes do projeto</h2>
+
+        <div class="componentes">
+
+            <span>Arduino Uno</span>
+
+            <span>ESP32</span>
+
+            <span>4 sensores ultrassônicos</span>
+
+        </div>
+
+        <p>
+            O modelo e a versão funcional usa
+            um Arduino Uno, ESP32 e 4 sensores
+            Ultrassonicos HC-SRO4.
+        </p>
+
+    </div>
+
+
+    <!-- NAVEGAÇÃO -->
+
+    <div class="navegacao-paginas">
+
+        <button type="button" class="pagina-anterior">
+            &#10094;
+        </button>
+
+        <span class="numero-pagina">1 / 2</span>
+
+        <button type="button" class="proxima-pagina">
+            &#10095;
+        </button>
+
+    </div>
+
+</div>
+
+                
+            </div>
+
+            <button
+                class="capa"
+                type="button"
+                aria-expanded="false"
+                aria-label="Abrir LumixVia"
+            >
+
+                <span class="moldura-capa">
+
+                    <span class="titulo-capa">
+                        LumixVia
+                    </span>
+
+                    <svg
+                        class="arte-capa arte-poste"
+                        viewBox="0 0 200 260"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                    >
+
+                        <!-- ILUMINAÇÃO DO POSTE -->
+
+                        <defs>
+
+                            <radialGradient id="luz-poste">
+
+                                <stop
+                                    offset="0%"
+                                    stop-color="#F5D99B"
+                                    stop-opacity="0.9"
+                                />
+
+                                <stop
+                                    offset="35%"
+                                    stop-color="#D4AD65"
+                                    stop-opacity="0.4"
+                                />
+
+                                <stop
+                                    offset="100%"
+                                    stop-color="#A38B62"
+                                    stop-opacity="0"
+                                />
+
+                            </radialGradient>
+
+                        </defs>
+
+                        <!-- HALO DE LUZ -->
+
+                        <circle
+                            class="halo-poste"
+                            cx="100"
+                            cy="83"
+                            r="95"
+                            fill="url(#luz-poste)"
+                        />
+
+                        <!-- CÍRCULOS DECORATIVOS -->
+
+                        <circle
+                            class="circulo-decorativo"
+                            cx="100"
+                            cy="100"
+                            r="75"
+                            stroke-width="0.5"
+                        />
+
+                        <circle
+                            class="circulo-decorativo"
+                            cx="100"
+                            cy="100"
+                            r="65"
+                            stroke-width="0.5"
+                        />
+
+                        <!-- VIDRO ILUMINADO -->
+
+                        <path
+                            class="lampada"
+                            d="M75 60 L82 110
+                               H118 L125 60 Z"
+                        />
+
+                        <!-- DESENHO DO POSTE -->
+
+                        <g
+                            stroke="currentColor"
+                            stroke-width="2"
+                            stroke-linejoin="round"
+                        >
+
+                            <path d="M100 25 L70 60 H130 Z"/>
+
+                            <path d="M75 60 L82 110 H118 L125 60"/>
+
+                            <path d="M100 60 V110"/>
+
+                            <path d="M82 110 H118 L100 125 Z"/>
+
+                            <path d="M96 125 V225 H104 V125"/>
+
+                            <path d="M85 225 H115 L125 240 H75 Z"/>
+                            
+                            <path d="M85 75 L115 95"/>
+
+                            <path d="M115 75 L85 95"/>
+
+                        </g>
+
+                    </svg>
+
+                </span>
+
+            </button>
+
+        </article>
+
+
+        <!-- SEGUNDO PROJETO: COFRESEGURO -->
+
+        <article class="livro livro-cofre">
+
+            <div class="pagina-interna">
+
+<div class="pagina-interna">
+
+    <!-- PRIMEIRA PÁGINA -->
+
+    <div class="folha ativa">
+
+        <h2>CofreSeguro (CRUD)</h2>
+
+        <img
+            src="assets/images/cofreseguro.png"
+            alt="Sistema CofreSeguro"
+            class="imagem-projeto"
+        >
+
+        <p>
+            Sistema desenvolvido em Python,
+            utilizando operações de criação,
+            leitura, atualização e exclusão
+            de registros.
+        </p>
+
+    </div>
+
+
+    <!-- SEGUNDA PÁGINA -->
+
+    <div class="folha">
+
+        <h2>Funcionamento do sistema</h2>
+
+        <div class="operacoes-crud">
+
+            <p><strong>C</strong> — Create</p>
+
+            <p><strong>R</strong> — Read</p>
+
+            <p><strong>U</strong> — Update</p>
+
+            <p><strong>D</strong> — Delete</p>
+
+        </div>
+
+        <p>
+            O sistema utiliza as quatro operações
+            fundamentais de CRUD para realizar
+            o gerenciamento de registros.
+        </p>
+
+    </div>
+
+
+    <!-- NAVEGAÇÃO -->
+
+    <div class="navegacao-paginas">
+
+        <button type="button" class="pagina-anterior">
+            &#10094;
+        </button>
+
+        <span class="numero-pagina">1 / 2</span>
+
+        <button type="button" class="proxima-pagina">
+            &#10095;
+        </button>
+
+    </div>
+
+</div>
+
+                
+            </div>
+
+            <button
+                class="capa"
+                type="button"
+                aria-expanded="false"
+                aria-label="Abrir CofreSeguro"
+            >
+
+                <span class="moldura-capa">
+
+                    <span class="titulo-capa">
+                        CofreSeguro (CRUD)
+                    </span>
+
+                    <svg
+                        class="arte-capa arte-cofre"
+                        viewBox="0 0 200 260"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                    >
+
+                        <!-- CÍRCULOS DECORATIVOS -->
+
+                        <circle
+                            class="circulo-decorativo"
+                            cx="100"
+                            cy="130"
+                            r="90"
+                            stroke-width="0.5"
+                        />
+
+                        <circle
+                            class="circulo-decorativo"
+                            cx="100"
+                            cy="130"
+                            r="80"
+                            stroke-width="0.5"
+                        />
+
+                        <!-- DESENHO DO CADEADO -->
+
+                        <g
+                            stroke="currentColor"
+                            stroke-width="2"
+                            stroke-linejoin="round"
+                        >
+
+                           <!-- HASTE ANIMADA DO CADEADO -->
+
+<g class="haste-cadeado">
+
+    <path d="
+        M65 110
+        V75
+        Q65 30 100 30
+        Q135 30 135 75
+        V110
+    "/>
+
+    <path d="
+        M78 110
+        V75
+        Q78 45 100 45
+        Q122 45 122 75
+        V110
+    "/>
+
+</g>
+
+                            <!-- CORPO DO CADEADO -->
+
+                            <rect
+                                x="45"
+                                y="110"
+                                width="110"
+                                height="110"
+                                rx="8"
+                            />
+
+                            <!-- MOLDURA INTERNA -->
+
+                            <rect
+                                x="55"
+                                y="120"
+                                width="90"
+                                height="90"
+                                rx="5"
+                            />
+
+                            <!-- FECHADURA -->
+
+                            <circle
+                                cx="100"
+                                cy="155"
+                                r="10"
+                            />
+
+                            <path
+                                d="M96 164
+                                   L91 185
+                                   H109
+                                   L104 164 Z"
+                                fill="#0B0B0D"
+                            />
+
+                            <!-- DETALHES DOS CANTOS -->
+
+                            <path d="M60 130 L75 145"/>
+
+                            <path d="M140 130 L125 145"/>
+
+                            <path d="M60 200 L75 185"/>
+
+                            <path d="M140 200 L125 185"/>
+
+                        </g>
+
+
+                        <!-- CHAVE ANIMADA -->
+
+                        <g class="chave-entrada">
+
+                            <g
+                                class="chave"
+                                stroke="#D8CBB3"
+                                stroke-width="2"
+                                stroke-linejoin="round"
+                                fill="#A38B62"
+                            >
+
+                                <!-- CABEÇA DA CHAVE -->
+
+                                <circle
+                                    cx="165"
+                                    cy="155"
+                                    r="17"
+                                />
+
+                                <circle
+                                    cx="165"
+                                    cy="155"
+                                    r="8"
+                                    fill="#171519"
+                                />
+
+                                <!-- HASTE E DENTES -->
+
+                                <path d="
+                                    M148 151
+                                    H109
+                                    V159
+                                    H118
+                                    V171
+                                    H126
+                                    V159
+                                    H135
+                                    V166
+                                    H142
+                                    V159
+                                    H148 Z
+                                "/>
+
+                            </g>
+
+                        </g>
+
+                    </svg>
+
+                </span>
+
+            </button>
+
+        </article>
+<!-- TERCEIRO PROJETO: LAYERS OF ME -->
+
+<article class="livro livro-layers">
+
+    <div class="pagina-interna">
+
+        <div class="pagina-interna">
+
+            <!-- PRIMEIRA PÁGINA -->
+
+            <div class="folha ativa">
+
+                <h2>Layers of Me</h2>
+
+                <img
+                    src="assets/images/layersofme.png"
+                    alt="Layers of Me"
+                    class="imagem-projeto"
+                >
+
+                <p>
+                    Layers of Me é um RPG narrativo que
+                    conta a história de Oliver, um
+                    adolescente que enfrenta problemas
+                    do cotidiano, como ansiedade e
+                    depressão. Oliver segue sua vida
+                    normalmente, até que acontecimentos
+                    recentes revelam que seus problemas
+                    continuam a se alastrar.
+                </p>
+
+            </div>
+
+            <!-- SEGUNDA PÁGINA -->
+
+            <div class="folha">
+
+                <h2>Desenvolvimento do jogo</h2>
+
+                <p>
+                    Informações sobre o desenvolvimento
+                    de Layers of Me.
+                </p>
+
+            </div>
+
+            <!-- NAVEGAÇÃO -->
+
+            <div class="navegacao-paginas">
+
+                <button type="button"
+                        class="pagina-anterior">
+                    &#10094;
+                </button>
+
+                <span class="numero-pagina">1 / 2</span>
+
+                <button type="button"
+                        class="proxima-pagina">
+                    &#10095;
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- CAPA DO LIVRO -->
+
+    <button
+        class="capa"
+        type="button"
+        aria-expanded="false"
+        aria-label="Abrir Layers of Me"
+    >
+
+        <span class="moldura-capa">
+
+            <span class="titulo-capa">
+                Layers of Me
+            </span>
+
+            <svg
+                class="arte-capa arte-nero"
+                viewBox="0 0 200 260"
+                xmlns="http://www.w3.org/2000/svg"
+            >
+
+                <!-- CÍRCULOS DECORATIVOS -->
+
+                <circle
+                    class="circulo-decorativo"
+                    cx="100"
+                    cy="130"
+                    r="90"
+                    fill="none"
+                    stroke-width="0.5"
+                />
+
+                <circle
+                    class="circulo-decorativo"
+                    cx="100"
+                    cy="130"
+                    r="80"
+                    fill="none"
+                    stroke-width="0.5"
+                />
+
+                <!-- CORPO DO NERO -->
+
+                <g class="nero-corpo">
+
+                    <path
+                        d="M65 130
+                           Q48 100 70 72
+                           Q95 42 130 65
+                           L158 70
+                           L137 98
+                           Q150 150 118 181
+                           Q100 196 80 177
+                           L40 184
+                           L58 155 Z"
+                        fill="#29343B"
+                      
+                    />
+
+                    <!-- ASA -->
+
+                    <path
+                        d="M112 117
+                           Q85 170 53 164
+                           Q70 135 112 117 Z"
+                        fill="#151C21"
+                        stroke="#0B0B0D"
+                        stroke-width="2"
+                    />
+
+                    <!-- PATAS -->
+
+                    <path
+                        d="M88 180 L82 205 L70 205
+                           M108 184 L114 205 L126 205"
+                        fill="none"
+                        stroke="#A38B62"
+                        stroke-width="3"
+                        stroke-linecap="round"
+                    />
+
+                    <!-- OLHO ANIMADO -->
+
+                    <g class="nero-olho">
+
+                        <ellipse
+                            cx="113"
+                            cy="83"
+                            rx="13"
+                            ry="16"
+                            fill="#E8E5DC"
+                        />
+
+                        <ellipse
+                            cx="116"
+                            cy="84"
+                            rx="8"
+                            ry="11"
+                            fill="#0B0B0D"
+                        />
+
+                        <circle
+                            cx="119"
+                            cy="79"
+                            r="3"
+                            fill="#FFFFFF"
+                        />
+
+                    </g>
+
+                </g>
+
+            </svg>
+
+        </span>
+
+    </button>
+
+</article>
+    </main>
+
+    <script src="livros.js"></script>
+
+</body>
+
+</html>

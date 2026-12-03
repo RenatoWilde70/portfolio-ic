@@ -1,0 +1,473 @@
+:root {
+    --bg: #000000;
+    --fg: #4f0606;
+    --red: #8b5cf6;
+    --muted: #151545;
+    --line: #30363d;
+    --font-title: 'Cinzel', serif;
+    --font-text: 'Cormorant Garamond', serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--bg);
+    color: var(--fg);
+    font-family: var(--font-text);
+}
+
+.hero {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    text-align: center;
+    padding-top: 110px;
+    background-image:
+        linear-gradient(
+            to bottom,
+            rgba(11, 11, 13, 0.2),
+            rgba(11, 11, 13, 0.9)
+        ),
+        url("assets/Imagens/Castelo Cósmico e Catedral Gótica.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+ 
+.hero {
+    width: 100%;
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+
+    padding: 0%;
+    margin: 0%;
+    background-color: var(--bg);
+}
+
+.hero-content {
+    width: 40%;
+    padding: 100px 40 px;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    text-align: left;
+}
+
+.hero-content h2 {
+    font-size: clamp(28px, 4vw, 60px);
+    color: #791015;
+    font-family: var(--font-title);
+    letter-spacing: 3px;
+}
+
+.hero-content p {
+    font-size: 15px;
+    color: #dcd6d6;
+    margin-top: 25px;
+}
+.hero-image {
+    width: 70%;
+    height: auto;
+    position: relative;
+    overflow: visible;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+    display: block;
+}
+.hero-content h3 {
+    font-size: 24px;
+    font-style: italic;
+    color: #dddddd;
+    margin-top: 30px;
+    margin-bottom: 15px;
+    letter-spacing: 2px;
+    font-family: var(--font-title);
+}    
+.hero-content .minha-historia,
+.hero-content .interesses-profissionais {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 18px;
+    font-style: italic;
+    color: #f4e5f1;
+    line-height: 1.6;
+    text-align: left;
+
+    border-left: 3px solid #760f15;
+    padding-left: 15px;
+    margin-top: 15px;
+}
+
+.lista-perfil {
+    list-style-type: disc;
+    padding-left: 25px;
+}
+
+.lista-perfil li {
+    font-size: 18px;
+    color: #D8CBB3;
+    margin-bottom: 12px;
+}
+
+.lista-perfil li::marker {
+    color: #791015;
+}
+.hero-name {
+    position: absolute;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    font-family: 'Cinzel', serif;
+    font-size: clamp(14px, 2vw, 27px);
+    font-weight: 700;
+    font-style: italic;
+    color: #e40abc;
+    letter-spacing: 0px;
+    text-align: center;
+    white-space: normal;
+
+    text-shadow: 2px 4px 15px #000000;
+    z-index: 2;
+    animation: aparecerNome 3s ease-out both;
+}
+.tooltip-container {
+    position: relative;
+    display: inline-block;
+
+    align-self: center;
+
+    margin-top: 35px;
+    margin-left: 0px;
+    margin-right: 0;
+    margin-bottom: 95px;
+
+}
+
+.project-link {
+    display: inline-block;
+    font-family: 'Cinzel', serif;
+    font-size: 16px;
+    font-style: italic;
+    letter-spacing: 3px;
+
+    color: #f4e5f1;
+    background-color: #100d13;
+
+    border: 1px solid #760f15;
+    padding: 15px 25px;
+
+    text-decoration: none;
+    text-align: center;
+    transition: all 0.4s ease;
+}
+.project-link:hover,
+.project-link:focus-visible {
+    color: #e40abc;
+    border-color: #e40abc;
+
+    box-shadow: 0 0 25px #e40abc55;
+
+    transform: translateY(-4px);
+
+}
+
+.tooltip-text {
+    position: absolute;
+    top: calc(100% + 15px);
+    left: 50%;
+
+    transform: translate(-50%, -10px);
+
+    width: 230px;
+    padding: 15px;
+
+    background-color: #100d13;
+    color: #f4e5f1;
+    border: 1px solid #760f15;
+
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 18px;
+    font-style: italic;
+    text-align: center;
+
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+
+    transition: all 0.4s ease;
+    z-index: 10;
+}
+.tooltip-container:hover .tooltip-text,
+.tooltip-container:focus-within .tooltip-text {
+    opacity: 1;
+    visibility: visible;
+    transform: translate(-50%, 0);
+}
+
+.tooltip-text::after {
+    content: "";
+    position: absolute;
+    top: 100%;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    border: 8px solid transparent;
+    border-bottom-color: #2f0d0f;
+}   
+.social-links {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    align-self: center;
+    width: 100%;
+    gap: 20px;
+    margin-left: 0%;
+    margin-top: 30px;
+    margin-bottom: 100px;
+    margin-right:0;
+}
+
+.social-item {
+    position: relative;
+}
+
+.social-item a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 50px;
+    height: 50px;
+
+    font-size: 25px;
+    color: #D8CBB3;
+    background-color: #100d13;
+
+    border: 1px solid #760f15;
+    text-decoration: none;
+
+    transition: all 0.4s ease;
+}
+.social-item a:hover,
+.social-item a:focus-visible {
+    color: #e40abc;
+    border-color: #e40abc;
+
+    box-shadow: 0 0 20px #e40abc55;
+
+    transform: translateY(-5px);
+}
+.social-tooltip {
+    position: absolute;
+
+    top: calc(100% + 15px);
+    left: 50%;
+
+    transform: translate(-50%, 0px);
+
+    background-color: #100d13;
+    color: #f4e5f1;
+
+    border: 1px solid #760f15;
+    padding: 8px 15px;
+
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 18px;
+    font-style: italic;
+
+    white-space: nowrap;
+
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+
+    transition: all 0.4s ease;
+    z-index: 10;
+}
+.social-item:hover .social-tooltip,
+.social-item:focus-within .social-tooltip {
+    opacity: 1;
+    visibility: visible;
+
+    transform: translate(-50%, 0);
+}
+.social-tooltip::after {
+    content: "";
+    position: absolute;
+
+    bottom: 100%;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    border: 6px solid transparent;
+    border-top-color: #760f15;
+}
+/* EFEITO DE NEVE Caindo */
+
+#snow-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    overflow: hidden;
+    pointer-events: none;
+
+    z-index: 9999;
+}
+
+.snowflake {
+    position: absolute;
+    top: -10px;
+
+    background-color: #f4e5f1;
+    border-radius: 50%;
+
+    box-shadow: 0 0 5px #ffffff55;
+
+    animation: snowfall linear infinite;
+}
+@keyframes snowfall {
+
+    0% {
+        transform: translate(0, -10px);
+    }
+
+    50% {
+        transform: translate(30px, 50vh);
+    }
+
+    100% {
+        transform: translate(-20px, 105vh);
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #snow-container {
+        display: none;
+    }
+}
+/* SOBRE MINHA PESSOA */
+
+.sobre-pessoa {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 30px 40px;
+
+    background-color: #080809;
+}
+
+.sobre-pessoa h3 {
+    font-family: 'Cinzel', serif;
+    font-size: 24px;
+    font-style: italic;
+
+    color: #f4e5f1;
+    letter-spacing: 2px;
+    text-align: center;
+
+    margin-bottom: 30px;
+}
+
+.sobre-pessoa p {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 18px;
+    font-style: italic;
+
+    color: #f4e5f1;
+    line-height: 1.6;
+    text-align: left;
+
+    border-left: 3px solid #760f15;
+    padding-left: 15px;
+    margin-bottom: 20px;
+}
+
+.ornamento {
+    color: #760f15;
+    font-size: 20px;
+    text-align: center;
+    letter-spacing: 3px;
+    margin: 25px 0;
+}
+.titulo-sobre {
+
+    font-family: 'Cinzel', serif;
+
+    font-size: 30px;
+
+    font-style: italic;
+
+    font-weight: 700;
+
+    color: #D8CBB3;
+
+    letter-spacing: 2px;
+
+    text-align: center;
+
+    margin-bottom: 30px;
+}
+.sobre-texto {
+    font-family: inherit;
+    color: #8B2020;
+    font-size: 20px;
+    line-height: 1.6;
+    text-align: center;
+    margin-bottom: 40px;
+}
+.foto-perfil {
+    display: block;
+    margin: 40px auto 0;
+}
+/* SEÇÃO SOBRE MIM */
+
+.sobre-pessoa .sobre-texto {
+    font-family: 'Cormorant Garamond', serif;
+    color: #D8C6A4;
+    font-size: 22px;
+    font-weight: 500;
+    line-height: 1.6;
+    text-align: center;
+    margin: 15px 20px;
+}
+
+/* ESPAÇAMENTO DA FOTO */
+
+.moldura-perfil {
+    margin-top: 50px;
+}
+
+.foto-perfil {
+    display: block;
+    margin: 0 auto;
+}
+.nero-corpo {
+    transform-box: fill-box;
+    transform-origin: center;
+    transform: scale(0.70);
+}
