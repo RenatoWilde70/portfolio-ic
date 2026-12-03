@@ -714,6 +714,7 @@
     }
 }
 
+
 /* ============================= */
 /* PÁGINAS INTERNAS ADICIONAIS   */
 /* ============================= */
@@ -833,7 +834,9 @@
 }
 
 
-/* COMPONENTES DO LUMIXVIA */
+/* ============================= */
+/* COMPONENTES DO LUMIXVIA       */
+/* ============================= */
 
 .componentes {
 
@@ -864,7 +867,9 @@
 }
 
 
-/* OPERAÇÕES DO CRUD */
+/* ============================= */
+/* OPERAÇÕES DO CRUD             */
+/* ============================= */
 
 .operacoes-crud {
 
@@ -890,6 +895,7 @@
 
     margin-right: 10px;
 }
+
 
 /* ============================= */
 /* DESTRANCAMENTO DO CADEADO     */
@@ -1007,7 +1013,11 @@
         animation: none;
     }
 }
-/* TÍTULO DA SEÇÃO DE PROJETOS */
+
+
+/* ============================= */
+/* TÍTULO DA SEÇÃO DE PROJETOS   */
+/* ============================= */
 
 .secao-projetos {
 
@@ -1049,29 +1059,97 @@
         transparent
     );
 }
-  .nero-olho {
-    transform-box: fill-box;
-    transform-origin: center;
+
+
+/* ============================= */
+/* LAYERS OF ME — CORVO          */
+/* ============================= */
+
+
+/* ARTE DA CAPA */
+
+.livro-layers .arte-nero {
+
+    color: var(--gold);
+
+    opacity: 0.9;
 }
 
-.livro-layers:hover .nero-olho {
+
+/* TAMANHO DO CORVO */
+
+.nero-corpo {
+
+    transform-box: fill-box;
+
+    transform-origin: center;
+
+    transform: scale(0.60);
+}
+
+
+/* MANTER A ARTE IMÓVEL */
+
+.livro-layers .capa:hover .arte-nero {
+
+    transform: none;
+}
+
+
+/* OLHO DO CORVO */
+
+.nero-olho {
+
+    transform-box: fill-box;
+
+    transform-origin: center;
+
+    transform: scaleY(1);
+}
+
+
+/* PISCAR AO PASSAR O MOUSE */
+
+.livro-layers:not(.aberto):hover .nero-olho,
+.livro-layers:not(.aberto):focus-within .nero-olho {
+
     animation: piscar 3s infinite;
 }
 
 
-    @keyframes piscar {
+/* ANIMAÇÃO DA PISCADA */
+
+@keyframes piscar {
 
     0%, 40%, 50%, 100% {
+
         transform: scaleY(1);
     }
 
     45% {
+
         transform: scaleY(0.05);
     }
-
 }
-.nero-corpo {
-    transform-box: fill-box;
-    transform-origin: center;
-    transform: scale(0.60);
+
+
+/* PARAR A ANIMAÇÃO AO ABRIR O LIVRO */
+
+.livro-layers.aberto .nero-olho {
+
+    animation: none;
+
+    transform: scaleY(1);
+}
+
+
+/* ACESSIBILIDADE DO CORVO */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .livro-layers:not(.aberto):hover .nero-olho,
+    .livro-layers:not(.aberto):focus-within .nero-olho {
+
+        animation: none;
+    }
 }
